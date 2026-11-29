@@ -1,3 +1,9 @@
+---
+layout: default
+title: Monitoring
+parent: OpenShift
+nav_order: 3
+---
 
 
 ### Enable user workload monitoring => Enable Prometheus/Thanos/AlertManager

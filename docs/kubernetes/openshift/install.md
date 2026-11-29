@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Installation OCP 
-parent:  Openshift
+parent: OpenShift
 nav_order: 2
 ---
 

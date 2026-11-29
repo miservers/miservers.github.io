@@ -1,3 +1,9 @@
+---
+layout: default
+title: Prometheus
+parent: OpenShift
+nav_order: 4
+---
 
 
 ### Install Prometheus Operator

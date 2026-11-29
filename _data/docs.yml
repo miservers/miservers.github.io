@@ -21,6 +21,19 @@ kubernetes:
     - title: Prometheus
       slug: Prometheus
    
+openshift:
+  title: OpenShift
+  url: docs/kubernetes/openshift
+  items:
+    - title: OpenShift
+      slug: openshift
+    - title: Installation OCP
+      slug: install
+    - title: Monitoring
+      slug: monitoring
+    - title: Prometheus
+      slug: prometheus
+
 middleware:
   title: Middlewaret
   url: docs/middleware

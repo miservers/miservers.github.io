@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Openshift
-parent:  Openshift
+title: OpenShift
+parent: OpenShift
 nav_order: 1
 ---
 
