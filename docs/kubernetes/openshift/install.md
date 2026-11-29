@@ -372,7 +372,8 @@ Console
 ```
 oc whoami --show-console
 ```
-https://console-openshift-console.apps.ocplab.safarit.local/
+
+[](https://console-openshift-console.apps.ocplab.safarit.local/)
 
 - User : kubeadmin
 - Password : `cat ~/install-ocp/ocp/auth/kubeadmin-password`
