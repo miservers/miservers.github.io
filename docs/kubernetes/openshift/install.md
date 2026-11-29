@@ -263,6 +263,13 @@ Les VMs se lance automatiquement, PAS de mot passe demandé, avec le virt-manage
 
 > **Sizing master0** : `10336 MiB / 4 vCPU` (valeur initiale testée) s'est révélé insuffisant une fois tous les operators + console + monitoring démarrés — RAM réservée par les pods à 99% et charge système >250% sur 4 cœurs, provoquant des redémarrages en cascade du kube-apiserver. `16384 MiB / 6 vCPU` (valeurs ci-dessus) tient correctement la charge complète d'un cluster 1 master + 1 worker. Vérifier l'hôte a assez de marge (`free -h`) avant d'augmenter.
 
+Si vous n’arrivez pas à vous connecter aux VM et que leurs interfaces sont détachées de `virbr-ocplab`, exécutez ces deux commandes depuis l’hôte.
+
+```bash
+sudo ip link set dev vnet0 master virbr-ocplab
+sudo ip link set dev vnet1 master virbr-ocplab
+```
+
 ## Core Install
 Lancer sur le bootstrap(console VNC/Virt-manager)
 
